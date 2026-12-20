@@ -1,0 +1,8 @@
+# ignore large data and intermediate h5ad files
+data/*.h5ad
+results/objects/*.h5ad
+
+# ignore python cache files
+__pycache__/
+*.pyc
+.DS_Store

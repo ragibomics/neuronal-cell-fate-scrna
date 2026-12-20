@@ -1,0 +1,8 @@
+Metric,Count
+Cells before QC,2930
+Cells removed (total count outlier),240
+Cells removed (gene count outlier),206
+Cells removed (high mito > 10%),4
+Cells after QC,2638
+Genes before QC,13913
+Genes after QC (min 3 cells),13016

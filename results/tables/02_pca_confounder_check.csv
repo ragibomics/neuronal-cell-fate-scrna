@@ -1,0 +1,3 @@
+Stage,Abs_Corr_PC1_vs_LogLibrarySize
+Un-normalized (log1p only),0.8906
+Normalized (CP10K + log1p + HVGs),0.2144

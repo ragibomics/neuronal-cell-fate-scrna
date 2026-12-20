@@ -1,0 +1,6 @@
+name: scrna
+channels:
+  - defaults
+dependencies:
+  - python=3.10
+prefix: /home/latitude_7400/ENTER/envs/scrna
